@@ -260,3 +260,4 @@
 2026-12-04 05:35 UTC | indian | Bengali Subject Matter Expert – Audio Trans… |  | telegram: msg 1529, facebook: video 1680762050109189, youtube: https://youtu.be/0fcZXgvoelw, instagram: failed: Web app answered 503 with a Google page, not JSON (it may have run out of time; if this keeps happening, check the deployment): , threads: off
 2026-12-04 15:57 UTC | fast | Generalist |  | telegram: msg 1553, facebook: video 29754773877472108, youtube: https://youtu.be/T1HrSyC6rqE, instagram: reel 18655123312050364, threads: post 18397217041225986
 2026-12-04 19:30 UTC | indian | Bengali Specialist |  | telegram: msg 1557, facebook: video 2206998953530094, youtube: https://youtu.be/RJoE_ggX8V4, instagram: reel 17958369546295458, threads: off
+2026-12-04 21:32 UTC | fast | BA - Text Situated Alignment Generalist Role |  | telegram: msg 1558, facebook: video 1466653971623558, youtube: https://youtu.be/pidiNM1e_IY, instagram: reel 18094829861236323, threads: off
