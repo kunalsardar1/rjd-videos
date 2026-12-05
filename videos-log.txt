@@ -266,3 +266,4 @@
 2026-12-05 13:46 UTC | fast | AI Video Evaluator |  | telegram: msg 1581, facebook: video 1930210174609467, youtube: https://youtu.be/FtoQuJtmsAw, instagram: reel 18094918571219987, threads: post 18117876053175168
 2026-12-05 16:24 UTC | specialist | AI Trainer (SWE) |  | telegram: msg 1593, facebook: video 2949905052056364, youtube: https://youtu.be/mXunfMGq_Lk, instagram: reel 18111382178251433, threads: post 18208287421379326
 2026-12-05 19:00 UTC | indian | Telugu Subject Matter Expert –… – Singapore |  | telegram: msg 1596, facebook: video 1831658994733027, youtube: https://youtu.be/DJnArvuOeLU, instagram: reel 17876272179641453, threads: off
+2026-12-05 21:19 UTC | fast | AI Safety and Policy Evaluator |  | telegram: msg 1597, facebook: video 1451624120389405, youtube: https://youtu.be/9pxfvai5MWU, instagram: reel 18035075132919724, threads: off
