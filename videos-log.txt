@@ -264,3 +264,4 @@
 2026-12-04 22:13 UTC | indian | Bengali Transcription Expert |  | telegram: msg 1559, facebook: video 4447146718763100, youtube: https://youtu.be/sqjISitkLEc, instagram: failed: Meta: Fatal [code -1/2207085] (An internal server error occurred. Please try again later.), threads: off
 2026-12-04 23:15 UTC | english | AI Safety Experts — English & Malay |  | telegram: msg 1560, facebook: video 2255830191810096, youtube: https://youtu.be/fsVMiFIMoGQ, instagram: reel 18293169769288408, threads: off
 2026-12-05 13:46 UTC | fast | AI Video Evaluator |  | telegram: msg 1581, facebook: video 1930210174609467, youtube: https://youtu.be/FtoQuJtmsAw, instagram: reel 18094918571219987, threads: post 18117876053175168
+2026-12-05 16:24 UTC | specialist | AI Trainer (SWE) |  | telegram: msg 1593, facebook: video 2949905052056364, youtube: https://youtu.be/mXunfMGq_Lk, instagram: reel 18111382178251433, threads: post 18208287421379326
