@@ -311,3 +311,4 @@
 2026-12-13 05:14 UTC | fast | Video Data Collector (Insta360 X5 or X6 ser… |  | telegram: msg 1727, facebook: video 1742967210579944, youtube: https://youtu.be/9QGnQCBglbc, instagram: reel 18139780126661731, threads: off
 2026-12-13 05:47 UTC | fast | Audio Video Annotator |  | telegram: msg 1729, facebook: video 2674511293019052, youtube: https://youtu.be/koEvZwrG2Ws, instagram: reel 17983687530155827, threads: off
 2026-12-13 06:26 UTC | specialist | Coding Author |  | telegram: msg 1730, facebook: video 2680171299113558, youtube: https://youtu.be/SmE235BFNwQ, instagram: reel 18158270056500335, threads: off
+2026-12-13 19:39 UTC | indian | Telugu Specialist |  | telegram: msg 1742, facebook: video 1709543067495039, youtube: https://youtu.be/71BobWDWzdI, instagram: reel 17966744235296596, threads: off
