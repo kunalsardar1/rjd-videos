@@ -314,3 +314,4 @@
 2026-12-13 19:39 UTC | indian | Telugu Specialist |  | telegram: msg 1742, facebook: video 1709543067495039, youtube: https://youtu.be/71BobWDWzdI, instagram: reel 17966744235296596, threads: off
 2026-12-13 22:47 UTC |  | no video (see the run log) |  | 
 2026-12-14 02:15 UTC | fast | Music Annotator |  | telegram: msg 1743, facebook: video 1126208727084787, youtube: https://youtu.be/hIrWKIuPttk, instagram: reel 17913829341327851, threads: off
+2026-12-14 04:25 UTC | indian | Foreground Voice Talent – Hungarian, Tamil,… |  | telegram: msg 1745, facebook: failed: upload failed (400): {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}, youtube: https://youtu.be/W_qMKa4_pIQ, instagram: failed: Meta: An unknown error has occurred., threads: off
