@@ -321,3 +321,4 @@
 2026-12-15 03:34 UTC | fast | Visual Content Evaluator |  | telegram: msg 1761, facebook: video 1834300677623300, youtube: https://youtu.be/qVUBOdvh3LA, instagram: reel 17918006541481543, threads: off
 2026-12-15 08:00 UTC | indian | Marathi Subject Matter Expert – AI… – Nagpur |  | telegram: msg 1764, facebook: video 2146530322645070, youtube: https://youtu.be/Qs5G_RsIpYg, instagram: reel 17915786598578758, threads: post 17997284355100137
 2026-12-15 10:48 UTC | fast | Video Editing Professional |  | telegram: msg 1768, facebook: video 1155572090551962, youtube: https://youtu.be/IgNZBFBQdF8, instagram: reel 18037890296675090, threads: off
+2026-12-15 11:43 UTC | fast | Prompt & Response Evaluator |  | telegram: msg 1769, facebook: video 1003777802411943, youtube: https://youtu.be/2vHRvtX21-U, instagram: reel 18198762403399890, threads: off
