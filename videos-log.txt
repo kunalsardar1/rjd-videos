@@ -324,3 +324,4 @@
 2026-12-15 11:43 UTC | fast | Prompt & Response Evaluator |  | telegram: msg 1769, facebook: video 1003777802411943, youtube: https://youtu.be/2vHRvtX21-U, instagram: reel 18198762403399890, threads: off
 2026-12-15 12:45 UTC | specialist | Data Operations & Evaluations Team Lead |  | telegram: msg 1770, facebook: video 2238370277093914, youtube: https://youtu.be/ZQq41ATx1jE, instagram: reel 18122519492043598, threads: off
 2026-12-16 00:45 UTC | indian | Marathi Voice Actor / Actress |  | telegram: msg 1779, facebook: video 1153761883932433, youtube: https://youtu.be/ZciiRdkwwf4, instagram: reel 18028018181718002, threads: off
+2026-12-16 03:00 UTC | fast | Car-Mounted 360° Video Recorder |  | telegram: msg 1780, facebook: video 1709187134033235, youtube: https://youtu.be/MSu5dypn4Bk, instagram: reel 18159824284528488, threads: off
