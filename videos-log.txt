@@ -352,3 +352,4 @@
 2026-12-19 15:39 UTC | fast | AI Benchmark Quality Reviewer |  | telegram: msg 1853, facebook: video 1481637986740352, youtube: https://youtu.be/hEbMdvY_eHM, instagram: reel 18120405707607237, threads: failed: Threads could not process the video (UNKNOWN)
 2026-12-19 17:37 UTC | specialist | Public Defenders — Paid Research Study |  | telegram: msg 1854, facebook: video 1198877129764124, youtube: https://youtu.be/_N1jPtdAYcg, instagram: reel 18009659142040564, threads: post 18124324394007329
 2026-12-19 18:50 UTC | fast | Fleet Safety / Dashcam Event Reviewer |  | telegram: msg 1855, facebook: video 995855383325041, youtube: https://youtu.be/Pw_dYH6_qS0, instagram: reel 17921903421489859, threads: off
+2026-12-19 19:50 UTC | fast | Image Editing QA |  | telegram: msg 1856, facebook: video 2329121694319604, youtube: https://youtu.be/a8EeN9O3HQA, instagram: reel 18121282112028883, threads: off
