@@ -347,3 +347,4 @@
 2026-12-18 18:12 UTC | specialist | Human Data Manager, New Grad |  | telegram: msg 1835, facebook: video 1181844627685225, youtube: https://youtu.be/Y-GNQdzZHRE, instagram: reel 18102735200408162, threads: off
 2026-12-18 19:18 UTC | fast | Generalist |  | telegram: msg 1836, facebook: video 1322956523330297, youtube: https://youtu.be/YbasPqm7K7E, instagram: reel 18156034027553940, threads: off
 2026-12-18 20:33 UTC | fast | AI Personalization Evaluatio… – Multilingual |  | telegram: msg 1837, facebook: video 1058328497311416, youtube: https://youtu.be/ZLNg_YkqaTA, instagram: reel 18117086891222260, threads: off
+2026-12-19 10:20 UTC | fast | Application Users - Blender on… - Generalist |  | telegram: msg 1842, facebook: video 1142124235118226, youtube: https://youtu.be/69pk2SurtcA, instagram: reel 18382265644213263, threads: failed: Threads could not process the video (UNKNOWN)
