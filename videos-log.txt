@@ -374,3 +374,4 @@
 2026-12-23 11:51 UTC | fast | iPhone Video Recorder (Spain) |  | telegram: msg 1917, facebook: video 2257868354766572, youtube: https://youtu.be/UUEypT7Txx8, instagram: reel 17929009449524098, threads: failed: Threads could not process the video (UNKNOWN)
 2026-12-23 14:56 UTC | fast | Application Users - Unreal Eng… - Generalist |  | telegram: msg 1919, facebook: video 4628956110726595, youtube: https://youtu.be/XY0dja2eO7o, instagram: reel 18070082192521367, threads: post 17970113262218083
 2026-12-23 17:41 UTC | specialist | Full Stack Developer |  | telegram: msg 1927, facebook: video 1122787087395141, youtube: https://youtu.be/3DB9biBbI70, instagram: reel 18457199824193130, threads: post 18140052643680424
+2026-12-23 19:36 UTC | hindi | AI Quality Analyst (Personalization) - Hindi |  | telegram: msg 1928, facebook: video 2257470305650021, youtube: https://youtu.be/owfgcBMPuX0, instagram: reel 18209243614343987, threads: off
