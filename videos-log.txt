@@ -371,3 +371,4 @@
 2026-12-22 19:58 UTC | hindi | Hindi Transcriber (AI Trainer) |  | telegram: msg 1909, facebook: video 1434492251823059, youtube: https://youtu.be/v0S0KFxB3x0, instagram: reel 18123223414768721, threads: off
 2026-12-22 20:35 UTC | fast | PDF Annotation & Transcription Expe… – Odiya |  | telegram: msg 1910, facebook: video 1808405594187285, youtube: https://youtu.be/okfS22HgWlc, instagram: reel 18066453110799945, threads: off
 2026-12-22 21:28 UTC | fast | GoPro Video Contributor – Appliance & Hardw… |  | telegram: msg 1911, facebook: video 3090290224704288, youtube: https://youtu.be/z9LP3lK3B6c, instagram: reel 18121040717032337, threads: off
+2026-12-23 11:51 UTC | fast | iPhone Video Recorder (Spain) |  | telegram: msg 1917, facebook: video 2257868354766572, youtube: https://youtu.be/UUEypT7Txx8, instagram: reel 17929009449524098, threads: failed: Threads could not process the video (UNKNOWN)
