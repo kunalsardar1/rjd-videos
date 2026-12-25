@@ -388,3 +388,4 @@
 2026-12-25 17:27 UTC | specialist | AI Developer Trace Task Auditor |  | telegram: msg 1965, facebook: video 1331491862475030, youtube: https://youtu.be/Ud2ZQkmi-ag, instagram: reel 18054366938631958, threads: off
 2026-12-25 19:20 UTC | hindi | Hindi (India) Dialect Voice Evaluation Expe… |  | telegram: msg 1966, facebook: video 1734157538411442, youtube: https://youtu.be/JOtXfQf1hU0, instagram: reel 18145777417628578, threads: off
 2026-12-25 20:08 UTC | fast | Video Data Annotation Specialist |  | telegram: msg 1967, facebook: video 1125877033832455, youtube: https://youtu.be/E-v9BP32w4o, instagram: reel 17986885677125104, threads: off
+2026-12-25 21:20 UTC | indian | AI Safety Experts — English & Punjabi |  | telegram: msg 1968, facebook: video 1185086344417480, youtube: https://youtu.be/XexnoWxV6mQ, instagram: reel 18343871509262947, threads: off
