@@ -397,3 +397,4 @@
 2026-12-26 20:08 UTC | fast | BA - Generalist (English + Creative data an… |  | telegram: msg 1986, facebook: video 1170877535697465, youtube: https://youtu.be/rfdrlV_5F_M, instagram: reel 18030003230944918, threads: off
 2026-12-27 11:29 UTC | indian | AI Safety Experts — English & Odia |  | telegram: msg 1992, facebook: video 2201018467453759, youtube: https://youtu.be/Jx07Wesporc, instagram: reel 18023197937745606, threads: post 17967351387252601
 2026-12-27 14:31 UTC | fast | Image Annotator |  | telegram: msg 1994, facebook: video 1208935865151113, youtube: https://youtu.be/6k8LgMZyv2c, instagram: reel 17924856969537082, threads: post 17944378752403727
+2026-12-27 17:09 UTC | fast | Code Reviewer - Python |  | telegram: msg 2002, facebook: video 1235323888820106, youtube: https://youtu.be/vicelzwvr44, instagram: reel 18140633434667478, threads: off
