@@ -429,3 +429,4 @@
 2027-01-01 15:49 UTC | fast | 3D Motion Evaluator |  | telegram: msg 2079, facebook: video 2297304831130550, youtube: https://youtu.be/cMebmsFv-rE, instagram: reel 18072469763796519, threads: failed: Threads could not process the video (UNKNOWN)
 2027-01-01 18:34 UTC | indian | Bengali Language Subject Matter Expert – AI… |  | telegram: msg 2080, facebook: video 1168238869463788, youtube: https://youtu.be/Ll-QToeOuxU, instagram: reel 18137364781801650, threads: off
 2027-01-01 20:52 UTC | fast | Professional Video Editor |  | telegram: msg 2081, facebook: video 1186741017293575, youtube: https://youtu.be/rENWWmbMsx8, instagram: reel 18101559914148252, threads: off
+2027-01-01 21:31 UTC | indian | PDF Annotation & Transcription Ex… – Bengali |  | telegram: msg 2082, facebook: video 1944760696533512, youtube: https://youtu.be/n3LaQHDiA3Q, instagram: reel 18494259709112574, threads: off
